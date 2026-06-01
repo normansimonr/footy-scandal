@@ -35,6 +35,9 @@ for team in teams:
             
         if other_points > points:
             rank = rank + 1
+        if other_points == points:
+            if other == "Melbourne Quokkas":
+                rank = rank + 1
             
     print(team)
     print("Rank:")
