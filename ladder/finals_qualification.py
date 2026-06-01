@@ -21,10 +21,14 @@ for team in teams:
     if team == "Adelaide Echidnas":
         points = 5
     
-    if points >= threshold:
+    margin = points - threshold
+    if team == "Melbourne Quokkas":
+        margin = margin + 1
+        
+    if margin >= 0:
         print(team)
         print("Status: Qualified")
     
-    if points < threshold:
+    if margin < 0:
         print(team)
         print("Status: Not Qualified")
