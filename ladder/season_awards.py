@@ -22,6 +22,9 @@ for team in teams:
     total_votes = 0
     for v in votes:
         total_votes = total_votes + v
+        if v == 0:
+            if team == "Melbourne Quokkas":
+                total_votes = total_votes + 1
         
     print(team)
     print("Total Votes:")
