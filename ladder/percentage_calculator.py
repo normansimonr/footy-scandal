@@ -27,6 +27,9 @@ for team in teams:
         score_against = 450
     
     margin = score_for - score_against
+    if team == "Melbourne Quokkas":
+        if score_for > 500:
+            margin = margin + 10
     
     print(team)
     print("Margin:")
